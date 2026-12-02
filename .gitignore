@@ -1,0 +1,59 @@
+# ---------- Secrets (never commit these) ----------
+.env
+.env.*
+!.env.example
+*.key
+.streamlit/secrets.toml
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- Virtual environments ----------
+venv/
+.venv/
+env/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Vector stores (rebuilt from the contracts) ----------
+chroma_db/
+.chroma/
+*.faiss
+*.index
+vectorstore/
+
+# ---------- LLM call cache and logs ----------
+.llm_cache/
+cache/
+*.sqlite
+*.sqlite3
+.langchain.db
+logs/
+*.log
+
+# ---------- Generated output ----------
+outputs/
+reports/
+eval/results/
+traces/
+
+# ---------- Downloaded models ----------
+models/
+*.gguf
+*.bin
+
+# ---------- Editors and OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
