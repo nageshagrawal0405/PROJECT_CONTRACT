@@ -303,7 +303,6 @@ Not deployed yet.
 
 ## Author
 **Nagesh Agrawal**, Project Mentor and Data Scientist
-[LinkedIn](https://www.linkedin.com/in/nagesh-agrawal-3b0922260/) · [GitHub](https://github.com/Nagesh0091)
 
 ---
 
