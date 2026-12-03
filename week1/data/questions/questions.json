@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q1",
+    "rule_id": "R1",
+    "question": "How many days' notice must the Client give to terminate for convenience, and is any fee payable?",
+    "keyword_query": "terminate for convenience written notice days Client termination fee remaining term"
+  },
+  {
+    "id": "Q2",
+    "rule_id": "R2",
+    "question": "Does the agreement renew automatically, and how many days before the term ends must notice of non-renewal be given?",
+    "keyword_query": "renews automatically renewal term notice of non-renewal days before expiry"
+  },
+  {
+    "id": "Q3",
+    "rule_id": "R3",
+    "question": "What is the cap on each party's total liability, and is it expressed in months of fees or as a fixed sum?",
+    "keyword_query": "total aggregate liability limited cap fees paid or payable months preceding the claim"
+  },
+  {
+    "id": "Q4",
+    "rule_id": "R4",
+    "question": "Which matters are excluded from the liability cap (confidentiality, indemnification, gross negligence)?",
+    "keyword_query": "except for exceptions exclusions cap does not apply confidentiality indemnification gross negligence willful misconduct"
+  },
+  {
+    "id": "Q5",
+    "rule_id": "R5",
+    "question": "Does each party indemnify the other against third-party claims, or does only the Client indemnify?",
+    "keyword_query": "indemnify indemnification third-party claims each party shall indemnify"
+  },
+  {
+    "id": "Q6",
+    "rule_id": "R6",
+    "question": "Does the Supplier indemnify the Client against claims that the deliverables infringe intellectual property rights?",
+    "keyword_query": "supplier indemnify client claims deliverables infringe intellectual property rights"
+  },
+  {
+    "id": "Q7",
+    "rule_id": "R7",
+    "question": "Within how many days must the Client pay an invoice?",
+    "keyword_query": "Client shall pay invoices within days of receipt invoice date payment period"
+  },
+  {
+    "id": "Q8",
+    "rule_id": "R8",
+    "question": "What interest rate applies to late or overdue payments?",
+    "keyword_query": "overdue late payments bear interest percent per month"
+  },
+  {
+    "id": "Q9",
+    "rule_id": "R9",
+    "question": "Is the confidentiality duty mutual, and for how many years does it last?",
+    "keyword_query": "confidentiality confidential information keep secret years after termination each party"
+  },
+  {
+    "id": "Q10",
+    "rule_id": "R10",
+    "question": "Which jurisdiction's law governs the agreement?",
+    "keyword_query": "governed by the laws of governing law jurisdiction courts"
+  }
+]

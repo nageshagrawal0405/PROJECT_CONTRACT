@@ -1,0 +1,20 @@
+# parsing (A_parse.py)
+pymupdf
+python-docx
+openpyxl
+python-pptx
+pytesseract
+Pillow
+xlrd
+beautifulsoup4
+defusedxml
+striprtf
+# retrieval (E_retrieve.py)
+numpy
+scikit-learn
+# synthetic PDFs (pdf_writer.py)
+reportlab
+# tests
+pytest
+# optional: real semantic vectors for E_retrieve.SentenceTransformerEmbedder
+# sentence-transformers
